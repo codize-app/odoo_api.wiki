@@ -22,7 +22,7 @@ Attribute | Type | Required | Description
 import requests
 import json
 
-url = 'http://localhost:8069/odoo-api/common/version'
+url = 'http://localhost:8069/odoo-api/object/fields_get'
 data = {'params': {'model': 'res.partner', 'db': 'odoo', 'login': 'admin', 'password': 'admin'}}
 headers = {'Content-type': 'application/json'}
 
